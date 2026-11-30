@@ -39,6 +39,7 @@
 | **deepseekHarness** |	开源Agent框架	| 一切皆插件的智能体组装底座。|
 | **device-mapper** | 存储管理 | 设备映射器用户空间工具。 |
 | **distrobox** | 容器工具 | 在容器中运行其他发行版。 |
+| **docker** | 容器化虚拟化平台 | 基于Linux内核隔离技术的应用打包与容器运行平台。 |
 | **dolphin** | 文件管理器 | KDE文件管理器。 |
 | **dosfstools** | 文件系统工具 | FAT文件系统工具。 |
 | **dracut** | 系统引导 | 生成初始ramdisk镜像。 |
