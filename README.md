@@ -136,6 +136,7 @@
 | **meld** | 差异比较 | 可视化文件差异比较工具。 |
 | **mesa-dri-drivers** | 图形驱动 | Mesa DRI驱动程序。 |
 | **mesa** | 图形驱动 | 开源OpenGL实现。 |
+| **micro-full** | 现代终端文本编辑器 | 集成X11与Wayland系统剪贴板支持的micro完整版。 |
 | **mtools** | 文件系统工具 | MS-DOS文件系统工具。 |
 | **nano** | 文本编辑器 | 简单终端文本编辑器。 |
 | **nethogs** | 网络监控 | 按进程网络带宽监控。 |
